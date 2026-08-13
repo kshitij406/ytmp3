@@ -1,0 +1,33 @@
+# Secrets — this file holds live YouTube session cookies. Never commit it.
+backend/www.youtube.com_cookies.txt
+*cookies*.txt
+.env
+.env.*
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Node
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Downloaded media
+downloads/
+*.mp3
+*.mp4
+*.webm
+*.m4a
+*.part
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.log
